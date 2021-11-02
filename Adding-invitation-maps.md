@@ -25,3 +25,20 @@ So, for example:
     <MapInfo>Template</MapInfo>
 </Stage>
 ```
+
+## Setting up the stage manager
+The template already has a fully functional stage manager, regardless...
+
+```cs
+public class TemplateMapManager : CustomMapManager {
+    protected internal override string[] CustomBGMs {
+        get {
+            // Put the file name of your BGM here, you don't need the full path.
+            return new string[] {"MyBGM.mp3"};
+        }
+    }
+}
+```
+
+CustomBGMs is just a string with the name of your BGM. If you put multiple strings in it'll change between them based on emotion level. (Maxes out at 3)
+The InitializeMap that's included changes the filter at the edge of the screen not not exist, you'll usually want this.
