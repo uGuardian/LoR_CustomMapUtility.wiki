@@ -103,4 +103,4 @@ public class TemplateMapManager : CustomMapManager {
 
 CustomBGMs is just a string with the name of your BGM. If you put multiple strings in it'll change between them based on emotion level. (Emotion level 0, 2, and 4 respectively).
 
-The InitializeMap that's included changes the filter at the edge of the screen not not exist, you'll usually want this.
+The InitializeMap that's included changes the filter at the edge of the screen not not show up, you'll usually want this.
