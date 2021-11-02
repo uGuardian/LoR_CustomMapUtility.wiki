@@ -1,15 +1,76 @@
 # Adding invitation maps
 In all of the following instructions, "Template" is just a placeholder for your own map names and such.
 
-## Setting up the stage folder
-TBD
+## Setting up the stage folders
+In your mod Resource folder, you'll need two new folders.
+
+The first is Stage, and the second is StageBGM. You can find templates for these in the Resource folder in this github.
+
+### Stage Folder
+You make a folder for every stage inside of this one.
+
+Inside that folder, you have 6 image files. These can be PNG or JPG and are caps sensitive.
+
+Only Background and Floor are required, all of the others can be ommitted.
+
+The image can be of any size and will be resized appropriately to fit the width of the screen. By default it centers on the screen.
+
+**Background:**
+This is exactly what it sounds like.
+
+**Floor:**
+This is also exactly what it sounds like.
+
+**FloorUnder:**
+This is for things like pillars under the floor and such, and also counterintuitively renders _over_ the floor. The important thing to remember is that this image will not flatten out like the floor will during the battle phase.
+
+**Scratch1:**
+This is the scratch that appears on the floor sometimes when a die rolls up to 16.
+
+**Scratch2:**
+This is the scratch that appears on the floor sometimes when a die rolls up to 30.
+
+**Scratch3:**
+This is the scratch that appears on the floor sometimes when a die rolls higher than the previous 2.
+
+If not all scratches are included, lower scratches will not be included at all, while higher scratches will default to the highest one available.
+
+### StageBGM Folder
+This folder includes all of your custom BGMs, which currently support MP3 and WAV formats.
+
+Currently does not support subfolders, all of the files go directly in the StageBGM folder.
 
 ## Initializing the map
-The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the OnWaveStart() method is recommended.
+The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method. It needs to be called every turn.
 
 ```cs
 CustomMapHandler.InitCustomMap("Template", new TemplateMapManager());
 ```
+
+So, for example:
+
+```cs
+public override void OnWaveStart() {
+    CustomMapHandler.InitCustomMap("Template", new TemplateMapManager());
+}
+```
+
+## Activating the map
+You call the following method, generally in `OnRoundStart()` as part of the same class you put the Init in.
+
+```cs
+CustomMapHandler.EnforceMap();
+```
+
+So, for example:
+
+```cs
+public override void OnRoundStart() {
+    CustomMapHandler.EnforceMap();
+}
+```
+
+If you feed it a value it will switch to the stage specified, but this is an advanced function and is discussed in [Map Related Methods](https://github.com/uGuardian/LoR_CustomMapUtility/wiki/Map-Related-Methods)
 
 ## Adding the map to your stage
 In the StageInfo.xml, you need to add the following line in the stage definition.
@@ -40,5 +101,5 @@ public class TemplateMapManager : CustomMapManager {
 }
 ```
 
-CustomBGMs is just a string with the name of your BGM. If you put multiple strings in it'll change between them based on emotion level. (Maxes out at 3)
+CustomBGMs is just a string with the name of your BGM. If you put multiple strings in it'll change between them based on emotion level. (Emotion level 0, 2, and 4 respectively).
 The InitializeMap that's included changes the filter at the edge of the screen not not exist, you'll usually want this.
