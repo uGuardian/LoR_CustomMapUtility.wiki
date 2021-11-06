@@ -31,7 +31,7 @@ This is the scratch that appears on the floor sometimes when a die rolls up to 1
 This is the scratch that appears on the floor sometimes when a die rolls up to 30.
 
 **Scratch3:**
-This is the scratch that appears on the floor sometimes when a die rolls higher than the previous 2.
+This is the scratch that appears on the floor sometimes when a die rolls over 30.
 
 If not all scratches are included, lower scratches will not be included at all, while higher scratches will default to the highest one available.
 
