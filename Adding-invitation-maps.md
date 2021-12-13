@@ -4,7 +4,7 @@ In all of the following instructions, "Template" is just a placeholder for your 
 ## Setting up the stage folders
 In your mod Resource folder, you'll need two new folders.
 
-The first is Stage, and the second is StageBGM. You can find templates for these in the Resource folder in this github.
+The first is Stage, and the second is CustomAudio. You can find templates for these in the Resource folder in this github.
 
 ### Stage Folder
 You make a folder for every stage inside of this one.
