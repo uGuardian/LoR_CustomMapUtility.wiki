@@ -36,10 +36,10 @@ This is the scratch that appears on the floor sometimes when a die rolls over 30
 
 If not all scratches are included, lower scratches will not be included at all, while higher scratches will default to the highest one available.
 
-### StageBGM Folder
-This folder includes all of your custom BGMs, which currently support MP3 and WAV formats.
+### CustomAudio Folder
+This folder includes all of your custom BGMs and other custom audio, which currently support most formats except AAC.
 
-Currently does not support subfolders, all of the files go directly in the StageBGM folder.
+Currently does not support subfolders, all of the files go directly in the CustomAudio folder.
 
 ## Initializing the map
 The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method. It needs to be called every turn.
