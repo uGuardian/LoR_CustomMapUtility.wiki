@@ -45,14 +45,14 @@ Currently does not support subfolders, all of the files go directly in the Custo
 The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method. It needs to be called every turn.
 
 ```cs
-CustomMapHandler.InitCustomMap("Template", new TemplateMapManager());
+CustomMapHandler.InitCustomMap("Template", typeof(TemplateMapManager));
 ```
 
 So, for example:
 
 ```cs
 public override void OnWaveStart() {
-    CustomMapHandler.InitCustomMap("Template", new TemplateMapManager());
+    CustomMapHandler.InitCustomMap("Template", typeof(TemplateMapManager));
 }
 ```
 
@@ -96,12 +96,10 @@ public class TemplateMapManager : CustomMapManager {
     protected internal override string[] CustomBGMs {
         get {
             // Put the file name of your BGM here, you don't need the full path.
-            return new string[] {"MyBGM.mp3"};
+            return new string[] {"MyBGM.ogg"};
         }
     }
 }
 ```
 
 CustomBGMs is just a string with the name of your BGM. If you put multiple strings in it'll change between them based on emotion level. (Emotion level 0, 2, and 4 respectively).
-
-The InitializeMap that's included changes the filter at the edge of the screen not not show up, you'll usually want this.
