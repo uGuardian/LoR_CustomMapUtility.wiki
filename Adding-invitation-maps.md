@@ -11,7 +11,8 @@ You make a folder for every stage inside of this one.
 
 Inside that folder, you have 6 image files. These can be PNG or JPG and are caps sensitive.
 
-Only Background and Floor are required, all of the others can be ommitted.
+~~Only Background and Floor are required, all of the others can be ommitted.~~
+All images are now optional, you can even leave out the floor and background if you really want.
 
 The image can be of any size and will be resized appropriately to fit the width of the screen. By default it centers on the screen.
 Generally you should let the utility, and by extension Unity, handle scaling of the Background, Floor, and FloorUnder since it already gets affected by game resolution settings.
