@@ -26,13 +26,13 @@ This is also exactly what it sounds like.
 This is for things like pillars under the floor and such, and also counterintuitively renders _over_ the floor. The important thing to remember is that this image will not flatten out like the floor will during the battle phase.
 
 **Scratch1:**
-This is the scratch that appears on the floor sometimes when a die rolls up to 16.
+This is the scratch that appears on the floor sometimes when damage dealt is up to 16.
 
 **Scratch2:**
-This is the scratch that appears on the floor sometimes when a die rolls up to 30.
+This is the scratch that appears on the floor sometimes when a damage dealt is up to 30.
 
 **Scratch3:**
-This is the scratch that appears on the floor sometimes when a die rolls over 30.
+This is the scratch that appears on the floor sometimes when a damage dealt is over 30.
 
 If not all scratches are included, lower scratches will not be included at all, while higher scratches will default to the highest one available.
 
