@@ -1,3 +1,8 @@
+### About Translations of this page
+Recently there has been some international interest in the tool. I only speak English myself, but I would love to post instructions in multiple languages.
+
+Feel free to submit translations of these instructions, I'll post them on the wiki alongside this one.
+
 # Adding invitation maps
 In all of the following instructions, "Template" is just a placeholder for your own map names and such.
 
