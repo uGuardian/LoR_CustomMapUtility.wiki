@@ -50,14 +50,14 @@ Currently does not support subfolders, all of the files go directly in the Custo
 The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method.
 
 ```cs
-CustomMapHandler.InitCustomMap("Template", typeof(TemplateMapManager));
+CustomMapHandler.InitCustomMap<TemplateMapManager>("Template");
 ```
 
 So, for example:
 
 ```cs
 public override void OnWaveStart() {
-    CustomMapHandler.InitCustomMap("Template", typeof(TemplateMapManager));
+    CustomMapHandler.InitCustomMap<TemplateMapManager>("Template");
 }
 ```
 
