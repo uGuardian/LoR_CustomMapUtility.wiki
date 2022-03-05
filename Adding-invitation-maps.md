@@ -47,7 +47,7 @@ This folder includes all of your custom BGMs and other custom audio, which curre
 Currently does not support subfolders, all of the files go directly in the CustomAudio folder.
 
 ## Initializing the map
-The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method. It needs to be called every turn.
+The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method.
 
 ```cs
 CustomMapHandler.InitCustomMap("Template", typeof(TemplateMapManager));
@@ -62,7 +62,7 @@ public override void OnWaveStart() {
 ```
 
 ## Activating the map
-You call the following method, generally in `OnRoundStart()` as part of the same class you put the Init in.
+You call the following method, generally in `OnRoundStart()` as part of the same class you put the Init in. It needs to be called every turn.
 
 ```cs
 CustomMapHandler.EnforceMap();
