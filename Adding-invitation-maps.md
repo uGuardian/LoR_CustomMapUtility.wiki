@@ -49,7 +49,7 @@ Currently does not support subfolders, all of the files go directly in the Custo
 ## Making a CustomMapHandler instance
 All CustomMapHandler commands are no longer static, and must be called through an instance with your Mod ID. The instance used throughout this document will be:
 ```cs
-CustomMapHandler cmh = new CustomMapHandler("TemplateModId");
+CustomMapHandler cmh = CustomMapHandler.GetCMU("TemplateModId");
 ```
 
 ## Initializing the map
@@ -104,7 +104,7 @@ The template already has a fully functional stage manager, regardless...
 
 ```cs
 public class TemplateMapManager : CustomMapManager {
-    protected internal override string[] CustomBGMs {
+    protected override string[] CustomBGMs {
         get {
             // Put the file name of your BGM here, you don't need the full path.
             return new string[] {"MyBGM.ogg"};
