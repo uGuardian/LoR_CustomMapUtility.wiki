@@ -118,7 +118,7 @@ CustomBGMs is just a string with the name of your BGM. If you put multiple strin
 
 
 # Template.cs
-For ease of reading, I'll include the entirety of Template.cs below:
+For ease of reading, I'll include the entirety of [Template.cs](https://github.com/uGuardian/LoR_CustomMapUtility/blob/CustomMapUtility/Template.cs) below:
 ```cs
 using CustomMapUtility;
 
