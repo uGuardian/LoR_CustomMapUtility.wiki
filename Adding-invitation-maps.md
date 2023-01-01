@@ -100,8 +100,9 @@ So, for example:
 </Stage>
 ```
 
-## Setting up the stage manager
-The template already has a fully functional stage manager, regardless...
+## Setting up the MapManager
+The following is an example MapManager.
+For maps with Abnormality text there's also CustomCreatureMapManager, which has more overrides and such.
 
 ```cs
 public class TemplateMapManager : CustomMapManager {
