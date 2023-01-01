@@ -48,7 +48,7 @@ OGG is preferred over MP3, although both are supported.
 Currently does not support subfolders, all of the files go directly in the CustomAudio folder.
 
 ## Making a CustomMapHandler instance
-All CustomMapHandler commands are no longer static, and must be called through an instance with your Mod ID. The instance used throughout this document will be:
+Most CustomMapHandler commands are no longer static, and must be called through an instance with your Mod ID. The instance used throughout this document will be:
 ```cs
 CustomMapHandler cmh = CustomMapHandler.GetCMU("TemplateModId");
 ```
