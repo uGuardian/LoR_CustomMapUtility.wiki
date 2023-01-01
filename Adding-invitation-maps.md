@@ -46,18 +46,24 @@ This folder includes all of your custom BGMs and other custom audio, which curre
 
 Currently does not support subfolders, all of the files go directly in the CustomAudio folder.
 
+## Making a CustomMapHandler instance
+All CustomMapHandler commands are no longer static, and must be called through an instance. The instance used throughout this document will be:
+```cs
+CustomMapHandler cmh = new CustomMapHandler("TemplateModId");
+```
+
 ## Initializing the map
 The following method must be called somewhere, and only once. Generally via a StageManager or Passive in the `OnWaveStart()` method.
 
 ```cs
-CustomMapHandler.InitCustomMap<TemplateMapManager>("Template");
+cmh.InitCustomMap<TemplateMapManager>("Template");
 ```
 
 So, for example:
 
 ```cs
 public override void OnWaveStart() {
-    CustomMapHandler.InitCustomMap<TemplateMapManager>("Template");
+    cmh.InitCustomMap<TemplateMapManager>("Template");
 }
 ```
 
@@ -65,14 +71,14 @@ public override void OnWaveStart() {
 You call the following method, generally in `OnRoundStart()` as part of the same class you put the Init in. It needs to be called every turn.
 
 ```cs
-CustomMapHandler.EnforceMap();
+cmh.EnforceMap();
 ```
 
 So, for example:
 
 ```cs
 public override void OnRoundStart() {
-    CustomMapHandler.EnforceMap();
+    cmh.EnforceMap();
 }
 ```
 
