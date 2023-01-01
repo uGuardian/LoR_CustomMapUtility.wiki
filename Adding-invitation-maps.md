@@ -43,6 +43,7 @@ If not all scratches are included, lower scratches will not be included at all, 
 
 ### CustomAudio Folder
 This folder includes all of your custom BGMs and other custom audio, which currently support most formats except AAC.
+OGG is preferred over MP3, although both are supported.
 
 Currently does not support subfolders, all of the files go directly in the CustomAudio folder.
 
@@ -141,7 +142,7 @@ namespace Template {
         protected override string[] CustomBGMs {
             get {
                 // Put the file name of your BGM here, you don't need the full path.
-                return new string[] {"MyBGM.mp3"};
+                return new string[] {"MyBGM.ogg"};
             }
         }
     }
