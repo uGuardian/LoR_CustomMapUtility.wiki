@@ -116,7 +116,9 @@ public class TemplateMapManager : CustomMapManager {
 CustomBGMs is just a string with the name of your BGM. If you put multiple strings in it'll change between them based on emotion level. (Emotion level 0, 2, and 4 respectively).
 
 
+
 For ease of reading, I'll include the entirety of Template.cs below.
+## Template.cs
 ```cs
 using CustomMapUtility;
 
